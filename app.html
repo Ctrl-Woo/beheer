@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Woo-zaaksysteem</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#start">Woo-zaaksysteem<span class="lakblok" aria-hidden="true"></span></a>
+<nav id="nav"><a href="#start">Start</a><a href="#procedures">Procedures</a><a href="#kalender">Kalender</a><a href="#adresboek">Adresboek</a><a href="#profiel">Profiel</a><a href="#hulp">Hulp</a><a href="index.html">Het model</a></nav>
+<button class="btn sm" id="nieuw" type="button">Nieuwe procedure</button>
+</div></header>
+<main id="main"><p class="sub">Bezig met laden…</p></main>
+<div id="ov" role="dialog" aria-modal="true"><div class="dlg" id="dlg"></div></div>
+<script src="engine.js"></script>
+<script src="lokaal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
